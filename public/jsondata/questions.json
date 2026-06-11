@@ -1,0 +1,899 @@
+{
+  "quiz": [
+    {
+      "id": "1",
+      "catagory": "HTML",
+      "question": "Expand HTML",
+      "answer": "HyperText Markup Language"
+    },
+    {
+      "id": "2",
+      "catagory": "CSS",
+      "question": "Expand CSS",
+      "answer": "CasCading StyleSheets"
+    },
+    {
+      "id": "3",
+      "catagory": "JS",
+      "question": "Expand JSON",
+      "answer": "Java Script Object Notation"
+    },
+    {
+      "catagory": "HTML",
+      "question": "developer of HTML ?",
+      "answer": "Tim Berners-Lee",
+      "id": "sNphnFzvMVw"
+    },
+    {
+      "catagory": "HTML",
+      "question": "what is HTML",
+      "answer": "Language Used To Create WebPages",
+      "id": "84ro8UOe9d4"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Use Of HTML?",
+      "answer": "used to structure content on webpages.",
+      "id": "4LcnY0HmB5o"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Tag in HTML ?",
+      "answer": "A tag is a keyword enclosed in angle brackets like <p>.",
+      "id": "N33htMRd9vQ"
+    },
+    {
+      "catagory": "HTML",
+      "question": "What's HTML Element",
+      "answer": "An HTML element consists of opening tag, content, and closing tag.",
+      "id": "fGpS5noLZYI"
+    },
+    {
+      "catagory": "HTML",
+      "question": "What does <!DOCTYPE html> mean?",
+      "answer": "It tells the browser that the document is written in HTML5.",
+      "id": "QvLrZwz3Cv8"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used for the largest heading?",
+      "answer": "<h1>",
+      "id": "wUuRTjmUW6g"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used for paragraphs?",
+      "answer": "<p>",
+      "id": "NmqG02w9czA"
+    },
+    {
+      "catagory": "HTML",
+      "question": "How many heading tags are there in HTML?",
+      "answer": "There are 6 heading tags (<h1> to <h6>).",
+      "id": "daZtFYs3lmY"
+    },
+    {
+      "catagory": "HTML",
+      "question": " Which tag is used to insert a line break?",
+      "answer": "<br>",
+      "id": "P2aT0m2Js8Q"
+    },
+    {
+      "catagory": "HTML",
+      "question": " Which tag is used to create a horizontal line?",
+      "answer": "<hr>",
+      "id": "-YfsPXoruDI"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to create links?",
+      "answer": "<a>",
+      "id": "_kdGOwjjdi0"
+    },
+    {
+      "catagory": "HTML",
+      "question": " What is the use of the href attribute?",
+      "answer": "It specifies the URL of the link.",
+      "id": "hubSR-PwZI8"
+    },
+    {
+      "catagory": "HTML",
+      "question": " What is the use of the src attribute?",
+      "answer": "It specifies the image path.",
+      "id": "U1O-cgSKGV0"
+    },
+    {
+      "catagory": "HTML",
+      "question": " What is the use of the alt attribute?",
+      "answer": "It provides alternate text if the image cannot load.",
+      "id": "-rxdPw6AeWs"
+    },
+    {
+      "catagory": "HTML",
+      "question": " Which tag is used to create ordered lists?",
+      "answer": "<ol>",
+      "id": "HSuCoi9Epq0"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to create unordered lists?",
+      "answer": "<ul>",
+      "id": "mKpfZwWPAbs"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used for table rows?",
+      "answer": "<tr>",
+      "id": "smMuk_rEOmI"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used for table headings?",
+      "answer": "<th>",
+      "id": "Ze5oFLTOOes"
+    },
+    {
+      "catagory": "HTML",
+      "question": " Which tag is used for table data?",
+      "answer": "<td>",
+      "id": "nmNp-8yn4N0"
+    },
+    {
+      "catagory": "HTML",
+      "question": " Which tag is used to create forms?",
+      "answer": "<form>",
+      "id": "wiVLbsiApJA"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to create input fields?",
+      "answer": "<input>",
+      "id": "XWOn27ex-Ts"
+    },
+    {
+      "catagory": "HTML",
+      "question": "What is the use of the type attribute in input?",
+      "answer": "It defines the type of input like text, password, email, etc.",
+      "id": "RinRKcfwtWA"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to create buttons?",
+      "answer": "<button>",
+      "id": "S6f8QCzsVcA"
+    },
+    {
+      "catagory": "HTML",
+      "question": " Which tag is used to create buttons?",
+      "answer": "<button>",
+      "id": "GV9R41r9v0g"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used for dropdown lists?",
+      "answer": "<select>",
+      "id": "a2E4PV0zO6Q"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used inside <select>?",
+      "answer": "<option>",
+      "id": "6yX2p37rKsM"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used for multi-line text input?",
+      "answer": "<textarea>",
+      "id": "d0vrdz7VVbA"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to play audio?",
+      "answer": "<audio>",
+      "id": "Hek2riK1IpI"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to play video?",
+      "answer": "<video>",
+      "id": "5inw8euqxdc"
+    },
+    {
+      "catagory": "HTML",
+      "question": " What is the purpose of the <head> tag?",
+      "answer": "It contains metadata, title, links to CSS, etc.",
+      "id": "VjHYFUqy-5E"
+    },
+    {
+      "catagory": "HTML",
+      "question": "What is the purpose of the <body> tag?",
+      "answer": "It contains visible webpage content.",
+      "id": "AtVDj00E9c4"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to make text bold?",
+      "answer": "<b> or <strong>",
+      "id": "Wd-d8T2nNs4"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to make text italic?",
+      "answer": "<i> or <em>",
+      "id": "YGIYsP4mHzI"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to underline text?",
+      "answer": "<u>",
+      "id": "OmS81a3Y_aY"
+    },
+    {
+      "catagory": "HTML",
+      "question": " Which tag is used to insert comments in HTML?",
+      "answer": "< !-- comment -->",
+      "id": "mVt_FjPjgVo"
+    },
+    {
+      "catagory": "HTML",
+      "question": "What is an attribute in HTML?",
+      "answer": "Attributes provide extra information about elements.",
+      "id": "UgY5im5G41I"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which attribute is used to give an element a unique name?",
+      "answer": "id",
+      "id": "4d06W8-C_NE"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which attribute is used to group elements?",
+      "answer": "class",
+      "id": "PWJUz8YBwpE"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to create divisions or sections?",
+      "answer": "<div>",
+      "id": "fKttBSttab4"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used for inline containers?",
+      "answer": "<span>",
+      "id": "1EYSgeFfjLs"
+    },
+    {
+      "catagory": "HTML",
+      "question": "What is HTML5?",
+      "answer": "HTML5 is the latest version of HTML.",
+      "id": "Y7xyMc5SldU"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Name some semantic tags in HTML5.",
+      "answer": "<header>, <footer>, <section>, <article>, <nav>",
+      "id": "mt3FO04_9eo"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Which tag is used to add webpage title?",
+      "answer": "<title>",
+      "id": "iyQp-rB8H7g"
+    },
+    {
+      "catagory": "HTML",
+      "question": "What is the difference between block and inline elements?",
+      "answer": "Block elements take full width, inline elements take only required width.",
+      "id": "Z-lSI5kgQ2k"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Can HTML create dynamic webpages alone?",
+      "answer": "No. HTML only structures content. JavaScript is used for dynamic functionality.",
+      "id": "QcyZQwNcSzs"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is CSS?",
+      "answer": "CSS stands for Cascading Style Sheets. It is used to style HTML elements.",
+      "id": "ndui20-6Sbo"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Why is CSS used?",
+      "answer": "CSS is used to design webpages by adding colors, layouts, spacing, and animations.",
+      "id": "gvPoptO9uPo"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Who developed CSS?",
+      "answer": "CSS was proposed by Håkon Wium Lie.",
+      "id": "jZ41PaBuepU"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is the full form of CSS?",
+      "answer": "Cascading Style Sheets.",
+      "id": "mavwI_cuo2Q"
+    },
+    {
+      "catagory": "CSS",
+      "question": "How many ways can CSS be added to HTML?",
+      "answer": "Three ways:  Inline CSS , Internal CSS , External CSS",
+      "id": "Zz7DauprPjo"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is Inline CSS?",
+      "answer": "CSS written inside the style attribute.",
+      "id": "o3eQv_hSijY"
+    },
+    {
+      "catagory": "CSS",
+      "question": " What is Internal CSS?",
+      "answer": "CSS written inside the <style> tag in the <head> section.",
+      "id": "RiAX_PLvIxc"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is External CSS?",
+      "answer": "CSS written in a separate .css file.",
+      "id": "rp9oK5V86jA"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which tag is used for internal CSS?",
+      "answer": "<style>",
+      "id": "xS31apGlstc"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which tag links external CSS?",
+      "answer": "<link>",
+      "id": "3ppmzYk-Pt8"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is a CSS selector?",
+      "answer": "A selector targets HTML elements to style them.",
+      "id": "KlMnRK7eE8o"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is an element selector?",
+      "answer": "It selects elements by tag name.",
+      "id": "uqLaE8IW6ZA"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is an ID selector?",
+      "answer": "It selects an element using id.",
+      "id": "mqbCdXsZUSw"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is a class selector?",
+      "answer": "It selects elements using class.",
+      "id": "blmrNcDUxpE"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which symbol is used for ID selector?",
+      "answer": "#",
+      "id": "g1zefixo09Q"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which symbol is used for class selector?",
+      "answer": ".",
+      "id": "hthWxInyCHE"
+    },
+    {
+      "catagory": "CSS",
+      "question": " What is a CSS property?",
+      "answer": "A style feature like color, width, margin.",
+      "id": "4e64IG9AxrU"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is a CSS value?",
+      "answer": "The setting given to a property like red, 20px.",
+      "id": "5FZZQH3hCNk"
+    },
+    {
+      "catagory": "CSS",
+      "question": "",
+      "answer": "",
+      "id": "7BpKPelM3vU"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property changes background color?",
+      "answer": "background-color",
+      "id": "GlyJwlKIHRQ"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property changes font size?",
+      "answer": "font-size",
+      "id": "De4_nrHt7r8"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property changes font style?",
+      "answer": "font-style",
+      "id": "1-xLlH6KB7U"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property makes text bold?",
+      "answer": "font-weight",
+      "id": "R4G_ziRx-1Y"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property aligns text?",
+      "answer": "text-align",
+      "id": "okVL8NLpI8w"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property adds space inside an element?",
+      "answer": "padding",
+      "id": "oOaaE4UIVIE"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property adds space outside an element?",
+      "answer": "margin",
+      "id": "L2kmjFdDrgg"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property adds border?",
+      "answer": "border",
+      "id": "hnqxOaYHZ0k"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is box model in CSS?",
+      "answer": "It consists of:  Content , Padding , Border , Margin",
+      "id": "WjIa9P8j84U"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property changes width?",
+      "answer": "width",
+      "id": "D_zPyOgj0MU"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property changes height?",
+      "answer": "height",
+      "id": "X7QaLfdub9g"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property rounds corners?",
+      "answer": "border-radius",
+      "id": "4LNN7EeEevk"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property adds shadow?",
+      "answer": "box-shadow",
+      "id": "_vClrIA3BEk"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property changes transparency?",
+      "answer": "opacity",
+      "id": "RXtjVsCNSnM"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property controls element visibility?",
+      "answer": "visibility",
+      "id": "ZJAl0OnU_AE"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property hides an element completely?",
+      "answer": "display : none;",
+      "id": "-MsXmec1Kn4"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is display: block?",
+      "answer": "Makes element take full width.",
+      "id": "loUBrPsPBww"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is display: inline?",
+      "answer": "Makes element take only required width.",
+      "id": "Cs2FGqRLiEU"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is display: flex?",
+      "answer": "Used for flexible layout design.",
+      "id": "3H8QLzuuTxk"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is Flexbox?",
+      "answer": "A CSS layout model for arranging items.",
+      "id": "W--9QF8wi2c"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property changes position?",
+      "answer": "position",
+      "id": "KNFVCmuBsKw"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Types of position in CSS?",
+      "answer": "static , relative , absolute , fixed , sticky",
+      "id": "4Yv8V8f0_IE"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property controls stacking order?",
+      "answer": "z-index",
+      "id": "BsnPsabohbc"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property changes cursor style?",
+      "answer": "cursor",
+      "id": "CEClHJ30_jM"
+    },
+    {
+      "catagory": "CSS",
+      "question": "Which property adds animation?",
+      "answer": "animation",
+      "id": "9Rc7juLIiI8"
+    },
+    {
+      "catagory": "CSS",
+      "question": "",
+      "answer": "",
+      "id": "t3Ul2hXIsxE"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is a pseudo-class?",
+      "answer": "Styles special states like :hover.",
+      "id": "ze2srdF1x8g"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is a pseudo-element?",
+      "answer": "Styles parts of elements like ::before.",
+      "id": "NWCQ88hk9yE"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is media query in CSS?",
+      "answer": "Used for responsive design on different screen sizes.",
+      "id": "Ut0RiiscJDs"
+    },
+    {
+      "catagory": "CSS",
+      "question": "What is responsive web design?",
+      "answer": "Designing websites to work on mobile, tablet, and desktop screens.",
+      "id": "8zPTUBLK7o0"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is JavaScript?",
+      "answer": "JavaScript is a programming language used to make webpages interactive.",
+      "id": "EPddInlONYg"
+    },
+    {
+      "catagory": "JS",
+      "question": "Who developed JavaScript?",
+      "answer": "JavaScript was created by Brendan Eich.",
+      "id": "sZB_xp144L8"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is the full form of JS?",
+      "answer": "JS stands for JavaScript.",
+      "id": "G2a0gut-fZQ"
+    },
+    {
+      "catagory": "JS",
+      "question": "Is JavaScript the same as Java?",
+      "answer": "No, both are different programming languages.",
+      "id": "ckbF-oTf3sY"
+    },
+    {
+      "catagory": "JS",
+      "question": "Where is JavaScript used?",
+      "answer": "It is used in web development, servers, games, and mobile applications.",
+      "id": "IT6ABGYQKRU"
+    },
+    {
+      "catagory": "JS",
+      "question": "Which tag is used to add JavaScript in HTML?",
+      "answer": "<script>",
+      "id": "DsC1eL-N8oA"
+    },
+    {
+      "catagory": "JS",
+      "question": "How many ways can JavaScript be added to HTML?",
+      "answer": "Three ways:  Inline JavaScript , Internal JavaScript , External JavaScript",
+      "id": "aaVVjWlUSpQ"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is a variable in JavaScript?",
+      "answer": "a Variable Stores Data",
+      "id": "JiPuxZTTdOw"
+    },
+    {
+      "catagory": "JS",
+      "question": "Which keywords are used to declare variables?",
+      "answer": "var , let , const",
+      "id": "4gu5sRY7MTk"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is the difference between let and const?",
+      "answer": "let values can change, const values cannot.",
+      "id": "w1HqG0bNG5Q"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is a data type?",
+      "answer": "It defines the type of data stored in a variable.",
+      "id": "VgdO1ew8JkI"
+    },
+    {
+      "catagory": "JS",
+      "question": " Name some primitive data types in JavaScript.",
+      "answer": "String, Number, Boolean, Undefined, Null, BigInt, Symbol",
+      "id": "wnkPebtJEo4"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is a string?",
+      "answer": "Text enclosed in quotes.",
+      "id": "dnUYb6ry0ik"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is a number data type?",
+      "answer": "Used for numeric values.",
+      "id": "V_YI6rSwmqA"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is a boolean?",
+      "answer": "A value that is either true or false.",
+      "id": "pKQCUtO7V1Y"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is undefined?",
+      "answer": "A variable declared but not assigned a value.",
+      "id": "kkuIeGOYz38"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is null?",
+      "answer": "It represents an empty value.",
+      "id": "jSppbKlmcsY"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is an array?",
+      "answer": "An array stores multiple values in a single variable.",
+      "id": "bTsBNqSaNmY"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is an object in JavaScript?",
+      "answer": "An object stores data in key-value pairs.",
+      "id": "4kvUPQNCIyk"
+    },
+    {
+      "catagory": "JS",
+      "question": " What is a function?",
+      "answer": "A Function is a block of Reusable Code",
+      "id": "KK2Et5rVuCE"
+    },
+    {
+      "catagory": "JS",
+      "question": "How do you call a function?",
+      "answer": "By using its name with parentheses.",
+      "id": "cKdansbXqIA"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is a parameter?",
+      "answer": "A variable passed into a function.",
+      "id": "zxL4HyC9uUk"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is an argument?",
+      "answer": "The actual value passed to a function.",
+      "id": "X6Heukk2skM"
+    },
+    {
+      "catagory": "JS",
+      "question": "Which statement is used for conditions?",
+      "answer": "if Statement",
+      "id": "2rprNWFCrqI"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is if...else?",
+      "answer": "Executes one block if condition is true and another if false.",
+      "id": "IBx6a3GBZ58"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is a loop?",
+      "answer": "A loop repeats code multiple times.",
+      "id": "yQVTUysI8dw"
+    },
+    {
+      "catagory": "JS",
+      "question": "Name different loops in JavaScript.",
+      "answer": "for while , do...while , for...of , for...in",
+      "id": "M1G6U9ujgPY"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is a for loop?",
+      "answer": "Used to repeat code a fixed number of times.",
+      "id": "yP-I5Ei2-qY"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is a while loop?",
+      "answer": "Runs while a condition is true.",
+      "id": "PB4MvWvz1-0"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is DOM?",
+      "answer": "DOM stands for Document Object Model.",
+      "id": "WpvAcPUTQho"
+    },
+    {
+      "catagory": "JS",
+      "question": "What does document.getElementById() do?",
+      "answer": "Selects an HTML element by ID.",
+      "id": "kT55jNpDKmI"
+    },
+    {
+      "catagory": "JS",
+      "question": "What does querySelector() do?",
+      "answer": "Selects the first matching HTML element.",
+      "id": "TNav-GxNTww"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is an event in JavaScript?",
+      "answer": "An action like click, hover, or keypress.",
+      "id": "kShJRFUn7gc"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is onclick?",
+      "answer": "An event that occurs when an element is clicked.",
+      "id": "Hi2VrQE9-0o"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is console.log()?",
+      "answer": "Used to display output in the browser console.",
+      "id": "I3t8w4BObaQ"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is an operator?",
+      "answer": "A symbol used to perform operations.",
+      "id": "aY2nrHvAdfE"
+    },
+    {
+      "catagory": "JS",
+      "question": "Name arithmetic operators in JavaScript.",
+      "answer": "+ ,  -  ,  *  ,  /  , %",
+      "id": "ATA3YRQqD94"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is the === operator?",
+      "answer": "Checks both value and data type.",
+      "id": "Z49t-8Z_PMc"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is the difference between == and ===?",
+      "answer": "== checks value only, === checks value and type.",
+      "id": "VQ9Fcl-K0tY"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is type conversion?",
+      "answer": "Changing one data type into another.",
+      "id": "WMQjhea4Js0"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is parseInt()?",
+      "answer": "Converts string to integer.",
+      "id": "9iQPrUf_oWQ"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is setTimeout()?",
+      "answer": "Executes code after a delay.",
+      "id": "bTut2qgXC3k"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is setInterval()?",
+      "answer": "Executes code repeatedly after fixed intervals.",
+      "id": "muUJpf_g5bM"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is an exception in JavaScript?",
+      "answer": "An error that occurs during execution.",
+      "id": "GdRiT1FC1IA"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is try...catch?",
+      "answer": "Used To handle errors",
+      "id": "wXv8f_F-_j0"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is JSON?",
+      "answer": "JSON stands for JavaScript Object Notation.",
+      "id": "vatstmgnfTk"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is localStorage?",
+      "answer": "Used to store data in the browser permanently.",
+      "id": "pOlDTqCw-dA"
+    },
+    {
+      "catagory": "JS",
+      "question": "Why is JavaScript important?",
+      "answer": "It adds interactivity and dynamic behavior to webpages.",
+      "id": "OcBvIXlnP0U"
+    },
+    {
+      "catagory": "JS",
+      "question": "What is prompt()?",
+      "answer": "It takes input from the user using a popup box.",
+      "id": "X9gjL3k6e7w"
+    },
+    {
+      "catagory": "HTML",
+      "question": "What is <b> in HTML",
+      "answer": "A Tag Used to Bold the Text (content)",
+      "id": "gu8pihut0fw"
+    },
+    {
+      "catagory": "HTML",
+      "question": "Why is <li> Used",
+      "answer": "To Create The list of Elements",
+      "id": "duGYksv8PTY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
